@@ -1,1 +1,1 @@
-Welcome to the Lairplay wiki!
+![](https://github.com/jmikeschultz/Lairplay/blob/master/DIST/lairplay.png)
